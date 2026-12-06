@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-06T16:07:04.964479Z",
+  "_captured_run_id": "r_8840019320a240459bd8fe114181441a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Table WORK.RATIO created, with 19 rows and 5 columns.",
+    "NOTE: Table ratio altered.",
+    "NOTE: 19 row(s) updated in ratio."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

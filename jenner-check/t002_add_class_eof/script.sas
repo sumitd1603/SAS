@@ -1,0 +1,12 @@
+data add_class;
+set sashelp.class end= eof;
+output;
+if eof then do;
+Name = 'Jason';
+Sex = 'M';
+Age = 12;
+Height = 56;
+Weight = 85;
+output;
+end;
+run;

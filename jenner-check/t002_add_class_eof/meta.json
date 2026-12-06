@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_add_class_eof",
+  "source_file": "Teach Back Session.sas",
+  "source_blob_sha": "8d1139585838170e5483a20ea55a21a84a56b396",
+  "source_commit": "571cd91dfe51321a6cce73443a0d70084812d109",
+  "notes": "Lines 298-309 of the source (code inside a block comment, uncommented as written): appends one row to sashelp.class with end=eof."
+}

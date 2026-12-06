@@ -1,0 +1,36 @@
+                                                   The Jenner System                16:06 Sunday, December 6, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.REVISION          Observations          4
+                          Member Type          DATA                   Variables             6
+                          Engine               PARQUET                Indexes               0
+                          Created              12/06/2026 16:06:31    Deleted Observations  0
+                          Last Modified        12/06/2026 16:06:31    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                             Engine/Host Dependent Information
+
+Filename           /tmp/work/r_0e0bc56d516d45489d86d3e49de0c7ad/work/3e8d1d5a-d44d-400a-9660-50b0acbc87b5/revision.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14867331
+Access Permission  rw-r--r--
+File Size (bytes)  4572
+
+
+                                       Alphabetic List of Variables and Attributes
+
+                              #    Variable    Type    Len    Format        Label
+
+                              4    cars        Char     10
+                              5    dob         Num       8    DATE9.
+                              1    name        Char     32
+                              3    pet         Char     10
+                              2    place       Char     20
+                              6    salary      Num       8    DOLLAR10.2    Monthly Salary
+
