@@ -1,0 +1,37 @@
+                                                   The Jenner System                16:06 Sunday, December 6, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                              Dependent Variable: MSRP Manufacturer suggested retail price                              
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3  2547584328  849194776     20.98    <.0001
+                          Error                  96  3885948918   40478635                    
+                          Corrected Total        99  6433533246                               
+
+                               Root MSE          6362.28218    R-Square            0.3960
+                               Dependent Mean   29440.20000    Adj R-Sq            0.3771
+                               Coeff Var           21.61087
+
+                                                  Parameter Estimates                                    
+
+              Variable    Label                        DF    Estimate  Standard Error   t Value  Pr > |t|
+              ----------  ---------------------  --------  ----------  --------------  --------  --------
+              Intercept   Intercept                     1       13051      8468.66546      1.54    0.1266
+              EngineSize  Engine size (liters)          1  1118.55661      2201.95788      0.51    0.6126
+              Cylinders   Number of cylinders           1  3206.59955      1210.68808      2.65    0.0095
+              MPG_City    City miles per gallon         1  -393.05536       244.86808     -1.61    0.1117
+
+                                   
+                                          -------------------------  --------
+                                          Durbin-Watson D               2.054
+                                          Number of Observations          100
+                                          1st Order Autocorrelation    -0.039
+

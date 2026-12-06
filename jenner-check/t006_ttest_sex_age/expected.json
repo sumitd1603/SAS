@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-06T16:07:04.972324Z",
+  "_captured_run_id": "r_10b4d096e30445259f43c45afa6abda5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: PROC TTEST data=SASHELP.CLASS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_ttest_sex_age",
+  "source_file": "Teach Back Session.sas",
+  "source_blob_sha": "8d1139585838170e5483a20ea55a21a84a56b396",
+  "source_commit": "571cd91dfe51321a6cce73443a0d70084812d109",
+  "notes": "Lines 666-669 of the source (code inside a block comment, uncommented as written): PROC TTEST class sex, var age on sashelp.class."
+}

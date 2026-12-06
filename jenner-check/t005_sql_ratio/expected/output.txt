@@ -1,0 +1,25 @@
+                                                   The Jenner System                16:06 Sunday, December 6, 2026     1
+
+                              Height    Weight
+Student             Age in        in        in
+Name      Gender     years    inches    pounds     Ratio
+--------------------------------------------------------
+Amir      M             13      61.2        95  1.552288
+Bethany   F             14      63.8       105  1.645768
+Carlos    M             12      58.5        88  1.504274
+Diana     F             11        53      62.5  1.179245
+Ethan     M             15        68       130  1.911765
+Fiona     F             13      60.5        92  1.520661
+George    M             14      65.5       115  1.755725
+Hannah    F             12        57        78  1.368421
+Ivan      M             11      55.8        72  1.290323
+Julia     F             15        64       108    1.6875
+Kevin     M             16      70.5       145  2.056738
+Lily      F             14        62      97.5  1.572581
+Marco     M             12      59.3        85   1.43339
+Nadia     F             13      61.8        93  1.504854
+Oscar     M             15      67.2       128  1.904762
+Priya     F             12      55.5        75  1.351351
+Quinn     M             13        63       100  1.587302
+Rosa      F             11      52.5        58  1.104762
+Samuel    M             14        66       120  1.818182

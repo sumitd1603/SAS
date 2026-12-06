@@ -1,0 +1,121 @@
+                                                   The Jenner System                16:06 Sunday, December 6, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.DEMOGRAPHICS      Observations          18
+                          Member Type          DATA                   Variables             2
+                          Engine               PARQUET                Indexes               0
+                          Created              12/06/2026 16:06:50    Deleted Observations  0
+                          Last Modified        12/06/2026 16:06:50    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                               Engine/Host Dependent Information
+
+Filename           /tmp/work/r_8950bb71a3e149bf92393164761e6f2e/work/89f6c4cb-15ac-4824-ada9-aa5425773c5b/demographics.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14867331
+Access Permission  rw-r--r--
+File Size (bytes)  1904
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              2    CONT        Num       8
+                                              1    region      Char      8
+
+
+                                                   The Jenner System                16:06 Sunday, December 6, 2026     2
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : CONT
+
+                                                         N Miss
+                                                         ------
+                                                              0
+                                                         ------
+
+
+                                                   The Jenner System                16:06 Sunday, December 6, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              region    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              AFR              3       16.67             3        16.67
+                              ASIA             3       16.67             6        33.33
+                              EUR              4       22.22            10        55.56
+                              LAM              2       11.11            12        66.67
+                              NAM              4       22.22            16        88.89
+                              OCE              2       11.11            18       100.00
+
+                                                   The Jenner System                16:06 Sunday, December 6, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  CONT
+
+                                                        Moments
+
+                            N                          18    Sum Weights                 18
+                            Mean               4.11111111    Sum Observations            74
+                            Std Deviation      1.87519062    Variance            3.51633987
+                            Skewness            -0.300589    Kurtosis            -0.5422904
+                            Uncorrected SS            364    Corrected SS        59.7777778
+                            Coeff Variation    45.6127449    Std Error Mean      0.44198667
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     4.111111     Std Deviation            1.87519
+                                 Median   4.000000     Variance                 3.51634
+                                 Mode     4.000000     Range                    6.00000
+                                                       Interquartile Range      2.00000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 4.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.301437    Pr > |t|    <.0001
+                                    Sign           M         9    Pr >= |M|   <.0001
+                                    Signed Rank    S      85.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           7
+                                                99%                7
+                                                95%                7
+                                                90%                7
+                                                75% Q3             5
+                                                50% Median         4
+                                                25% Q1             3
+                                                10%                1
+                                                5%                 1
+                                                1%                 1
+                                                0% Min             1
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                1         3         5        14
+                                                1         2         6        15
+                                                1         1         6        16
+                                                3         6         7        17
+                                                3         5         7        18
+

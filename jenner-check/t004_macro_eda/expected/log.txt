@@ -1,0 +1,50 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* small stand-in for sashelp.demographics, with the region and CONT columns the macro call uses */
+5          data work.demographics;
+6            input region $ CONT;
+7            datalines;
+26         ;
+27         run;
+NOTE: DATA WORK.DEMOGRAPHICS
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: The data set WORK.DEMOGRAPHICS has 18 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+28
+29         %macro eda(input=  ,
+30                    class= ,
+31                    var  = );
+32
+33         proc contents data= &input;
+34         run;
+35
+36         proc means data= &input nmiss;
+37         run;
+38
+39         proc freq data= &input;
+40         tables &class;
+41         run;
+42
+43         proc univariate data= &input plots;
+44         var &var;
+45         run;
+46
+47         %mend;
+48
+49         %eda( input= work.demographics ,
+50               class= region,
+51               var  = CONT);
+NOTE: PROC CONTENTS data=WORK.DEMOGRAPHICS
+
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_plots_cont.svg

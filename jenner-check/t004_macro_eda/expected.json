@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-06T16:07:04.956833Z",
+  "_captured_run_id": "r_8950bb71a3e149bf92393164761e6f2e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: The data set WORK.DEMOGRAPHICS has 18 observations and 2 variables.",
+    "NOTE: PROC CONTENTS data=WORK.DEMOGRAPHICS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
